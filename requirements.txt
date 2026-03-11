@@ -1,0 +1,17 @@
+paddleocr==3.0.1
+paddlepaddle==3.3.0
+pymupdf
+faiss-cpu
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+sentence-transformers
+tavily-python
+numpy
+tqdm
+opencv-python
+pillow
+python-dotenv
+urllib3==1.26.18
+langchain-huggingface
